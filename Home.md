@@ -49,5 +49,5 @@ Alternatively here is a table of contents to find specific resources more quickl
 - [Coaches|coaching.md#be-a-coach-at-one-of-our-workshops]
 
 ### Accounts
-- [Our social media accounts|social_media.md#over-view-of-accounts-we-have]
-- [Account management|accounts.md]
+- [Our social media accounts](wiki/social_media.md#over-view-of-accounts-we-have)
+- [Account management](wiki/accounts.md)
