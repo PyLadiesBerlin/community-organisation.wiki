@@ -42,12 +42,12 @@ Supporting can range from one off events, regular or a series of events, handlin
 
 As we mentioned there are many ways to get involved. Some of the most common ways include:
 
-- [giving a talk or workshop](giving_a_workshop_or_talk.md)
-- [facilitating an event](facilitating_events.md)
-- [being a coach or mentor](coaching.md)
-- [helping other on slack](coaching.md#support-others-on-slack)
-- [managing our social media platforms](social_media.md)
-- [managing our emails](accounts.md#email-account-management)
+- [giving a talk or workshop|giving_a_workshop_or_talk.md]
+- [facilitating an event|facilitating_events.md]
+- [being a coach or mentor|coaching.md]
+- [helping other on slack|coaching.md#support-others-on-slack]
+- [managing our social media platforms|social_media.md]
+- [managing our emails|accounts.md#email-account-management]
 
 ### Other ways you might support the community
 
@@ -93,6 +93,6 @@ We rotate facilitation of this meeting and if you are interesting in running the
 
 ## Ready for more?
 
-[> back to the starting point](Home.md)
-[> other ways to support the community](supporting_pyladies.md#other-ways-you-might-support-the-community)
-[> hosting PyLadies Berlin](./hosting_and_sponsorship.md#hosting-pyladies)
+[> back to the starting point|Home.md]
+[> other ways to support the community|supporting_pyladies.md#other-ways-you-might-support-the-community]
+[> hosting PyLadies Berlin|hosting_and_sponsorship.md#hosting-pyladies]
