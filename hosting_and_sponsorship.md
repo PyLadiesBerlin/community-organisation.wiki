@@ -44,7 +44,7 @@ We have a slack channel for job posts; you can join our slack [here](https://sla
 
 ### Company speaker(s)
 
-We normally reserve a 5-10 minutes slot after our introduction for a host/sponsor presentation. Speakers should check out our [speakers guide](./speakers_guide.md). Note that:
+We normally reserve a 5-10 minutes slot after our introduction for a host/sponsor presentation. Speakers should check out our [speakers guide](speakers_guide.md). Note that:
    - Audience level may vary significantly and there will be folks at all stages of their career 
    - We therefore ak that you assume no prior knowledge but infinite intelligence.
    - Consider "folks" instead of "guys" and try to use other inclusive language (find more examples in our speaker guide)
@@ -73,7 +73,7 @@ We have also received and welcome donations of books and software licenses which
 
 ### Conference Tickets
 
-Please see our documentation on conferences [here](./conference.md)
+Please see our documentation on conferences [here](conference.md)
 
 ### What we can offer in return
 
@@ -83,6 +83,6 @@ In return for your sponsorship we will add your logo to our website on the spons
 
 ## Ready for more?
 
-[> back to the starting point](../start_here.md)
-[> about PyLadies](./about_pyladies.md)
-[> giving a talk or workshop](./giving_a_workshop_or_talk.md)
+[> back to the starting point](Home.md)
+[> about PyLadies](about_pyladies.md)
+[> giving a talk or workshop](giving_a_workshop_or_talk.md)

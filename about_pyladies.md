@@ -29,7 +29,7 @@ In 2020 a global PyLadies council was formed. The Council has 9 seats, including
 
 The Berlin chapter has existed since 2013 and runs monthly meetups/ workshops through Meetup.com. We are more than 1000 members strong, although most sessions run with between 30-50 attendees (pre-pandemic). We have members of all experience levels and backgrounds.
 
-You can get a sense of the events we run by looking at the past events on [Meetup](https://www.meetup.com/pyladies-berlin/events/past) we also have some slides and materials from past events in this [repository](../../README.md#past-workshops)
+You can get a sense of the events we run by looking at the past events on [Meetup](https://www.meetup.com/pyladies-berlin/events/past) we also have some slides and materials from past events in this [repository](https://github.com/PyLadiesBerlin/resources/README.md#past-workshops)
 
 ## Places you can find us
 
@@ -68,6 +68,6 @@ Every person involved in our events and online community should comply with our 
 
 ## Ready for more?
 
-[> back to start point](../start_here.md)
-[> supporting the community](./supporting_pyladies.md#other-ways-you-might-support-the-community)
-[> sponsoring PyLadies Berlin](./hosting_and_sponsorship.md#sponsoring-pyladies)
+[> back to start point](Home.md)
+[> supporting the community](supporting_pyladies.md#other-ways-you-might-support-the-community)
+[> sponsoring PyLadies Berlin](hosting_and_sponsorship.md#sponsoring-pyladies)

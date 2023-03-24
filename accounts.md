@@ -26,7 +26,7 @@ To access the sites below you will need to be part of our google group and be gi
 - [Twitch](https://www.twitch.tv/pyladiesberlin)
 
 
-For guidelines on how for our social media accounts you can check out our documentation [here](./social_media.md).
+For guidelines on how for our social media accounts you can check out our documentation [here](social_media.md).
 
 ## Google group
 
@@ -66,6 +66,6 @@ The code will be available in the PyLadies slack in the channel `#2fa-open`.
 
 # Ready for more?
 
-[> back to the starting point](../start_here.md)
-[> social media guidelines](./social_media.md)
-[> supporting the community](./supporting_pyladies.md#other-ways-you-might-support-the-community)
+[> back to the starting point](Home.md)
+[> social media guidelines](social_media.md)
+[> supporting the community](supporting_pyladies.md#other-ways-you-might-support-the-community)

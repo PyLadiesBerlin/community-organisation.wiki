@@ -6,7 +6,7 @@ We run monthly talk evenings but can also arrange meetups at other times if our 
 
 You don't need to be an expert to give a talk, sharing anything you have learnt will certainly help someone else. We will also help you by discussing the idea together and/or giving feedback on a dry run through (rehearsal).
 
-We have put together this [speakers guide](./speakers_guide.md) to help you get started but feel free to reach out to us if you have further questions.
+We have put together this [speakers guide](speakers_guide.md) to help you get started but feel free to reach out to us if you have further questions.
 
 ## Who can speak at our events
 
@@ -20,6 +20,6 @@ We have a wide range of people of differing experiences in our community. Of cou
 
 Not all talks need to be technical in subject, we welcome talks that empower and inspire our community in other skill sets such as how to negotiate their wage, how to practice mindful goal setting, how to ask questions, or how to journal. We normally leave space at our events for a 5 minute lighting talk that is on a foundational topic such as those mentioned, this section is named non coding super powers to highlight the importance of also developing in parallel such skills.
 
-[back to the starting point](../start_here.md)
-[organizing an event](./facilitating_events.md)
-[supporting the community](./supporting_pyladies.md#other-ways-you-might-support-the-community)
+[back to the starting point](Home.md)
+[organizing an event](facilitating_events.md)
+[supporting the community](supporting_pyladies.md#other-ways-you-might-support-the-community)
