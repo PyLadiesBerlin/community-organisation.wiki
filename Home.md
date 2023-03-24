@@ -50,4 +50,4 @@ Alternatively here is a table of contents to find specific resources more quickl
 
 ### Accounts
 - [Our social media accounts](wiki/social_media.md#over-view-of-accounts-we-have)
-- [Account management](wiki/accounts.md)
+- [Account management](https://github.com/PyLadiesBerlin/community-organisation/wiki/accounts.md)
