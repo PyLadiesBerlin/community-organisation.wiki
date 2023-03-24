@@ -28,7 +28,7 @@
 Our meetup is paid for by the PSF. A community member is required to be the main organizer, this may require them to add their credit card details but should not result in them being charged. Other members can be given different roles, which gives them different access rights such as being a co-organizer, event organizer etc In general we are not using these roles strictly but they may be useful to allow folks to create Meetup events.
 
 - [Setting up an event on meetup](./facilitating_events.md#setting-up-the-meetup-event)
-- [Template](./templates/meetup_template.md)
+- [Template](./meetup_template.md)
 
 ### Slack
 
@@ -51,19 +51,19 @@ We have a number of integrations in slack
 
 ***Note that currently all tweets will also be posted in the slack channel #city-berlin and to our Facebook group.***
 
-[Templates](./templates/social_media_templates.md)
+[Templates](./social_media_templates.md)
 
 ### Instagram
 
-[Templates](./templates/social_media_templates.md)
+[Templates](./social_media_templates.md)
 
 ### LinkedIn
 
-[Templates](./templates/social_media_templates.md)
+[Templates](./social_media_templates.md)
 
 ### Facebook
 
-[Templates](./templates/social_media_templates.md)
+[Templates](./social_media_templates.md)
 
 ### YouTube
 

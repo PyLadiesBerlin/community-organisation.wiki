@@ -34,17 +34,17 @@ First you will need to decide on when you want your event to run, our regular se
 
 #### Month before
 - [ ] Define Speakers
-- [ ] Send [Speakers invitation email](./templates/email_templates.md#speaker-invitation-email)
+- [ ] Send [Speakers invitation email](./email_templates.md#speaker-invitation-email)
 - [ ] Announce event with speakers, location, gender policy, photo policy (copy [draft meetup](https://www.meetup.com/pyladies-berlin/events/279950871) event)
 - [ ] Define hosts & collect host information
-- [ ] Send [Host confirmation email](./templates/email_templates.md#host-confirmation-email)
+- [ ] Send [Host confirmation email](./email_templates.md#host-confirmation-email)
 - [ ] Organize Food/ drinks
-- [ ] Tweet event when announced ([template](./templates/social_media_templates.md#announcing-an-event-on-twitter))
+- [ ] Tweet event when announced ([template](./social_media_templates.md#announcing-an-event-on-twitter))
 - [ ] Check with speaker if coaches are needed and [search for coaches](#getting-support-to-facilitate-your-event)
 
 
 #### Two weeks before
-- [ ] Tweet event two weeks before ([template](./templates/social_media_templates.md#tweet-for-shortly-before-event))
+- [ ] Tweet event two weeks before ([template](./social_media_templates.md#tweet-for-shortly-before-event))
 - [ ] Check with speaker about installation instructions/reading material and update announcement.
 - [ ] Update meetup announcement with agenda, networking breaks, if snacks or drinks will be available
 - [ ] Check in with hosts and ask if support is needed for reception
@@ -55,8 +55,8 @@ First you will need to decide on when you want your event to run, our regular se
 - [ ] [dry run](#supporting-a-dry-run) with speakers
 
 #### Week of the event
-- [ ] Tweet event on week & thank sponsors ([template](./templates/social_media_templates.md#tweet-to-thank-sponsors))
-- [ ] Double check with host: microphone (if needed), soft drinks, power plugs, internet. [Host follow up email](./templates/email_templates.md#host-confirmation-email)
+- [ ] Tweet event on week & thank sponsors ([template](./social_media_templates.md#tweet-to-thank-sponsors))
+- [ ] Double check with host: microphone (if needed), soft drinks, power plugs, internet. [Host follow up email](./email_templates.md#host-confirmation-email)
 - [ ] Ask host if attendees list is needed and/or special location directions
 - [ ] Send to host to print [PyLadies arrow signs](https://docs.google.com/presentation/d/1_SNnpaWBK3I74e4TWW4wudf6JMGBSYaq_90W2BiCiEk/edit?usp=sharing)
 - [ ] Print [feedback forms](https://docs.google.com/document/d/1jxBpZGpVUFIPMiQhG9O9_c2zi5LHFjhsR0dyCO2dAD4/edit?usp=sharing)
@@ -75,13 +75,13 @@ Arrive 30-60 mins before and prepare the event.
 #### During the event
 - [ ] Do introduction and Community announcements (You can find template slides to copy [here](https://docs.google.com/presentation/d/1uriUhoqOH4FH2BYzWgcRowE-MJTvtfpQHlLbHa-K5O4/edit?usp=share_link))
 - [ ] Take photos of all the speakers and audience
-- [ ] Tweet about it (or after the event with photos) ([template](./templates/social_media_templates.md#tweet-during-an-event))
+- [ ] Tweet about it (or after the event with photos) ([template](./social_media_templates.md#tweet-during-an-event))
 
 #### After the event
-- [ ] Tweet after event (if not done during the event) ([template](./templates/social_media_templates.md#tweet-after-an-event))
+- [ ] Tweet after event (if not done during the event) ([template](./social_media_templates.md#tweet-after-an-event))
 - [ ] Upload photos to [google drive](https://drive.google.com/drive/folders/1hqNE_Ol8l8dqERk-PZ2xdODWV2Go7wLs?usp=sharing)
 - [ ] Open PR with resources to this repository
-- [ ] Email sponsors & host to thank them ([template](./templates/email_templates.md#sponsor-thank-you-email))
+- [ ] Email sponsors & host to thank them ([template](./email_templates.md#sponsor-thank-you-email))
 - [ ] Copy feedback forms to [feedback spreadsheet](https://drive.google.com/file/d/1TnPorEJSaIn4ZE-dPDgLd-4d_0V7by0q/view)
 - [ ] Adjust guides if valuable feedback came up
 
@@ -95,14 +95,14 @@ TODO ensure these match the trello cards
 
 #### Month before
 - [ ] Define Speakers
-- [ ] Send [Speakers guidelines email](./templates/email_templates.md#speaker-emails)
+- [ ] Send [Speakers guidelines email](./email_templates.md#speaker-emails)
 - [ ] Announce event with speakers, location, gender policy, photo policy (copy [draft meetup](https://www.meetup.com/pyladies-berlin/events/279950871) event)
-- [ ] Tweet event when announced ([template](./templates/social_media_templates.md#announcing-an-event-on-twitter))
+- [ ] Tweet event when announced ([template](./social_media_templates.md#announcing-an-event-on-twitter))
 - [ ] Check with speaker if coaches are needed and [search for coaches](#getting-support-to-facilitate-your-event)
 
 
 #### Two weeks before
-- [ ] Tweet event two weeks before ([template](./templates/social_media_templates.md#tweet-for-shortly-before-event))
+- [ ] Tweet event two weeks before ([template](./social_media_templates.md#tweet-for-shortly-before-event))
 - [ ] Check with speaker about installation instructions/reading material and update announcement.
 - [ ] Update meetup announcement with agenda, networking breaks, if snacks or drinks will be available
 - [ ] Check in with hosts and ask if support is needed for reception
@@ -113,7 +113,7 @@ TODO ensure these match the trello cards
 - [ ] [dry run](#supporting-a-dry-run) with speakers
 
 #### Week of the event
-- [ ] Tweet event on week & thank sponsors ([template](./templates/social_media_templates.md#tweet-to-thank-sponsors))
+- [ ] Tweet event on week & thank sponsors ([template](./social_media_templates.md#tweet-to-thank-sponsors))
 - [ ] Create slido to run QA for the event ([how to](#creating-a-qa-with-slido))
 - [ ] Prepare introduction slides [past example](https://docs.google.com/presentation/d/1eXlFE6fCRDP08dmDU563OLSFtH3NGDs0d9u9m-9H9I4/edit?usp=sharing)
 - [ ] set up [streamyard](#stream-events-on-streamyard)
@@ -126,10 +126,10 @@ Join the call or streamyard 30 mins before.
 #### During the event
 - [ ] Welcome people joining the call
 - [ ] Do introduction and Community announcements (You can find template slides to copy [here](https://docs.google.com/presentation/d/1uriUhoqOH4FH2BYzWgcRowE-MJTvtfpQHlLbHa-K5O4/edit?usp=sharing))
-- [ ] Tweet about it (or after the event with photos) ([template](./templates/social_media_templates.md#tweet-during-an-event))
+- [ ] Tweet about it (or after the event with photos) ([template](./social_media_templates.md#tweet-during-an-event))
 
 #### After the event
-- [ ] Tweet after event (if not done during the event) ([template](./templates/social_media_templates.md#tweet-after-an-event))
+- [ ] Tweet after event (if not done during the event) ([template](./social_media_templates.md#tweet-after-an-event))
 - [ ] Open PR with resources to this repository
 - [ ] Add [chapters to youtube video](./social_media.md#adding-chapters-to-youtube) (after meetup)
 
@@ -151,24 +151,24 @@ If you are looking for coaches then you can post directly in the channel [#city-
 
 ## Finding a host
 
-We have many hosts reaching out to us by email, we ask them to fill in the following [form](https://forms.gle/mTkQXXaNpp25f3oS6), this allows us to collect all the required information to pair them with an event. The collected information can be found in our [google drive](https://docs.google.com/spreadsheets/d/15N5kAJcsTmwtalY0JsbH_hwjLrFpSh5JeV-uXF3b3-A/edit#gid=1904672576) (note you will need to be part of our [google group](./accounts.md#google-group) to access this) We try to contact them 1-2 months before the event to book the date, you can use the following [template](./templates/email_templates.md#host-confirmation-email) to reach out to them. If companies are wondering what hosting involves you can point them to the information in this [repository](./hosting_and_sponsorship.md) and ask them to fill in the form linked before.
+We have many hosts reaching out to us by email, we ask them to fill in the following [form](https://forms.gle/mTkQXXaNpp25f3oS6), this allows us to collect all the required information to pair them with an event. The collected information can be found in our [google drive](https://docs.google.com/spreadsheets/d/15N5kAJcsTmwtalY0JsbH_hwjLrFpSh5JeV-uXF3b3-A/edit#gid=1904672576) (note you will need to be part of our [google group](./accounts.md#google-group) to access this) We try to contact them 1-2 months before the event to book the date, you can use the following [template](./email_templates.md#host-confirmation-email) to reach out to them. If companies are wondering what hosting involves you can point them to the information in this [repository](./hosting_and_sponsorship.md) and ask them to fill in the form linked before.
 
 When choosing a host how many participants they can accommodate is often the deciding factor. Some location might also be able to sponsor food, childcare or have other factors that match the requirements of your event. In return for hosting we offer companies a 5-10 minute speaker spot at the start of the meetup and thank them on our socials. In the future we also want to add them to our website.
 
-One week before the event we recommend sending the following [follow up email](./templates/email_templates.md#host-follow-up-email) to ensure everything is ready ahead of the event.
+One week before the event we recommend sending the following [follow up email](./email_templates.md#host-follow-up-email) to ensure everything is ready ahead of the event.
 
 ## Finding speakers
 
 We usually ask community members directly to give talks and also have some that reach out to us by email. We ask potential speakers to fill in the following [form](https://forms.gle/K7qGPhzkuAfNmuWNA), this allows us to collect all the required information to announce the event. You can check if we have any speakers in the resulting [google sheet](https://docs.google.com/spreadsheets/d/15N5kAJcsTmwtalY0JsbH_hwjLrFpSh5JeV-uXF3b3-A/edit#gid=502229920) (note that to access this you will need to be part of our [google group](./accounts.md#google-group)). 
 
-Once you have a date for the event you can send an email (or slack message) to the speaker inviting them to the meetup and setting up a dry run (if requested), the [following template email](./templates/email_templates.md#speaker-invitation-email) should help you.
+Once you have a date for the event you can send an email (or slack message) to the speaker inviting them to the meetup and setting up a dry run (if requested), the [following template email](./email_templates.md#speaker-invitation-email) should help you.
 
-Around one week before the event we recommend sending this [follow up email](./templates/email_templates.md#speaker-follow-up-email) to check the speaker is ready for the event (this can also be a chance to set up a dry run through if one was requested and it has not happened yet)
+Around one week before the event we recommend sending this [follow up email](./email_templates.md#speaker-follow-up-email) to check the speaker is ready for the event (this can also be a chance to set up a dry run through if one was requested and it has not happened yet)
 
 
 ## Setting up the meetup event
 
-We run our events mostly via Meetup.com (occasionally we use [eventbright](https://www.eventbrite.com/)). To be able to create an event and see draft events you will need to be made an organizer in the group, you can [email](mailto:berlin@pyladies.com) us to request this. In the draft events we have a [template event](https://www.meetup.com/pyladies-berlin/events/279950871) which can be copied, the text and some tips can also be found in this [repository](./templates/meetup_template.md#meetup-template).
+We run our events mostly via Meetup.com (occasionally we use [eventbright](https://www.eventbrite.com/)). To be able to create an event and see draft events you will need to be made an organizer in the group, you can [email](mailto:berlin@pyladies.com) us to request this. In the draft events we have a [template event](https://www.meetup.com/pyladies-berlin/events/279950871) which can be copied, the text and some tips can also be found in this [repository](./meetup_template.md#meetup-template).
 
 There are also some example events you can check: [workshop example](https://www.meetup.com/PyLadies-Berlin/events/258893777/), [talk example](https://www.meetup.com/PyLadies-Berlin/events/260312181/).
 
