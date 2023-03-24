@@ -1,5 +1,3 @@
-# FAQ
-
 ### What do PyLadies Berlin do?
   * Monthly meetups with talks and workshops. 
   * Speaker support program (brainstorming, CFP support, feedback in slides, notes, rehearsh talks)
